@@ -4,8 +4,8 @@ using namespace std;
 int x, y;
 
 void byValue(int a, int b) {
-    x = b;
-    y = a;
+    x = a;
+    y = b;
 }
 void byReference(int &a, int &b) { 
     int temp = a;
@@ -25,4 +25,5 @@ int main(){
       cout << "Setelah tukarByValue : a = " << x << ", b = " << y << endl;
       byReference(x, y);
       cout << "Setelah tukarByReference : a = " << x << ", b = " << y << endl;
+
 }
